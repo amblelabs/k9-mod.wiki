@@ -26,6 +26,8 @@ You then fill the slots with fully charged `Lithium Cells`.
 - You can use `K9 Wristband` to make K9 follow you more closely
 <img width="515" height="251" alt="image" src="https://github.com/user-attachments/assets/34182dae-3705-442c-a58c-10802d7ba89a" />
 
+## Healing K9
+- K9 is fed and can be healed with redstone, or right clicked with a wrench to get to full health. Remember that health and battery are separate.
 
 ## Abilites
 
